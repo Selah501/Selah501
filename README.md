@@ -32,7 +32,7 @@ flowchart LR
 
 ## 어떻게 만들었나
 
-**[AI 회사 운영 사례집](https://github.com/Selah501/ai-company-cases)**에 만든 과정과 막혔던 점을 적습니다. 첫 편은 놓친 경고 메일 한 통에서 시작한 회사 관제 화면입니다.
+[AI 회사 운영 사례집](https://github.com/Selah501/ai-company-cases)에 만든 과정과 막혔던 점을 적습니다. 첫 편은 놓친 경고 메일 한 통에서 시작한 회사 관제 화면입니다.
 
 ## 만든 것
 
