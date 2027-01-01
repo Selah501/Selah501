@@ -40,6 +40,10 @@ Q-function은 어떤 선택이 좋은 결과로 이어지는지 경험으로 배
 
 **[haatz.shop](https://www.haatz.shop)** 올바른집 홈페이지입니다. 제품을 고르고 상담과 설치 예약까지 할 수 있습니다. 블로그의 새 후기는 자동으로 올라오고, 끝난 행사는 알아서 내려갑니다.
 
+<a href="https://github.com/Selah501/allzip-blog-writer"><img src="./assets/blog-writer.svg" width="100%" alt="올바른집 글쓰기 AI. 사진에 있는 것만 씁니다"></a>
+
+**[allzip-blog-writer](https://github.com/Selah501/allzip-blog-writer)** 현장 사진으로 블로그 후기 초안을 쓰는 AI 스킬입니다. 지어내지 않도록 사진과 한 장씩 대조하고, 손님 정보가 보이면 멈춥니다. 누구나 무료로 쓸 수 있게 공개했습니다.
+
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/Selah501/gablewall"><img src="./assets/gablewall.webp" width="100%" alt="gablewall 계산 결과 화면"></a><br><b><a href="https://github.com/Selah501/gablewall">gablewall</a></b><br>박공벽의 높이와 길이를 계산하는 웹 도구</td>
@@ -59,6 +63,7 @@ Q-function은 어떤 선택이 좋은 결과로 이어지는지 경험으로 배
 
 - [놓친 경고 메일 한 통에서 시작한 회사 관제 화면](https://github.com/Selah501/ai-company-cases/blob/main/cases/01-control-tower.md)
 - [화면은 떴는데 예약은 안 됐다: 홈페이지 아침 점검](https://github.com/Selah501/ai-company-cases/blob/main/cases/02-morning-check.md)
+- [사진에 있는 것만 쓰는 블로그 AI](https://github.com/Selah501/ai-company-cases/blob/main/cases/03-blog-writer.md)
 
 <img src="./assets/timeline.svg" width="100%" alt="걸어온 길. 2025년 10월 첫 타이머 앱, 2026년 6월 이벤트 페이지, 2026년 11월 회사 관제 화면, 2026년 12월 새 홈페이지, 2027년 1월 로봇 주문">
 
