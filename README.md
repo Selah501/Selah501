@@ -9,7 +9,12 @@
 
 ## 만들고 있는 회사
 
-사람은 결정하고 반복되는 일은 AI가 맡는 **AI 오토노머스 컴퍼니**가 목표입니다. 아직 만들어 가는 중이라, 쓰고 있는 것과 시험하는 것, 공부하는 것을 나눠 적습니다.
+<table>
+<tr>
+<td width="40%"><img src="./assets/wish2027.webp" width="100%" alt="2027 WISH 카드. 나의 OPCT OS 완성하고 비즈니스 정착. 단비애비와 AI 에이전트 제이코치가 함께 서명"></td>
+<td width="60%" valign="middle">사람은 결정하고 반복되는 일은 AI가 맡는 <b>AI 오토노머스 컴퍼니</b>가 목표입니다. 아직 만들어 가는 중이라, 쓰고 있는 것과 시험하는 것, 공부하는 것을 나눠 적습니다.<br><br><b>2027년 목표</b><br>1. 회사 업무를 OPCT OS로 잇기<br>2. AI로 만든 것을 사업으로 키우기<br>3. 시뮬레이션에서 배운 두뇌를 실물 로봇에 연결하기</td>
+</tr>
+</table>
 
 <img src="./assets/pipeline.svg" width="100%" alt="전화 한 통이 시공 후기가 되기까지. 전화 요약, 상담과 예약, 작업 지시서, 현장 체크리스트, 완료 보고서, 재고와 재무, 블로그 초안">
 
@@ -56,14 +61,5 @@ Q-function은 어떤 선택이 좋은 결과로 이어지는지 경험으로 배
 - [화면은 떴는데 예약은 안 됐다: 홈페이지 아침 점검](https://github.com/Selah501/ai-company-cases/blob/main/cases/02-morning-check.md)
 
 <img src="./assets/timeline.svg" width="100%" alt="걸어온 길. 2025년 10월 첫 타이머 앱, 2026년 6월 이벤트 페이지, 2026년 11월 회사 관제 화면, 2026년 12월 새 홈페이지, 2027년 1월 로봇 주문">
-
-## 2027년 목표
-
-<table>
-<tr>
-<td width="46%"><img src="./assets/wish2027.webp" width="100%" alt="2027 WISH 카드. 나의 OPCT OS 완성하고 비즈니스 정착. 단비애비와 AI 에이전트 제이코치가 함께 서명"></td>
-<td width="54%" valign="middle"><b>나의 OPCT OS를 완성하고<br>비즈니스로 정착시키기</b><br><br>사람과 AI 에이전트가 함께 서명한 새해 약속입니다.<br><br>1. 회사 업무를 OPCT OS로 잇기<br>2. AI로 만든 것을 사업으로 키우기<br>3. 시뮬레이션에서 배운 두뇌를 실물 로봇에 연결하기</td>
-</tr>
-</table>
 
 <sub>실제 사업에 쓰는 코드는 손님 정보를 지키기 위해 비공개입니다.</sub>
